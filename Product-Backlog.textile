@@ -73,16 +73,45 @@ high risk
 
 US 04.01.01
 As a borrower, I want to request a book that is not currently accepted or borrowed so that I can borrow a book.
+1 point
+low risk
+
 US 04.02.01
 As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status so that I know which books I have requested and whether the request has been accepted.
+1 point
+low risk
+
 US 04.03.01
 As an owner, I want to be notified of a request so that I know a request needs to be processed.
+1 point
+low risk
+
 US 04.04.01
 As an owner, I want to view all the requests on one of my books so that I can decide which request to accept.
 Accepting
+3 points
+low risk
+
+##----------------------------------------------------------##
+
 US 05.01.01
 As an owner, I want to accept a request for one of my books (Any other requests on the book are declined.) so that I can lend my book to the one I choose.
+8 points
+high risk
+
 US 05.02.01
 As an owner, I want to decline a request for one of my books, in case I don’t want to lend a book to someone.
+5 points
+medium risk
+
 US 05.03.01
 As a borrower, I want to be notified of an accepted request so that I know a request has been accepted, and proceed to pick up the book.
+1 point
+low risk
+
+US 05.04.01
+As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username so that I can keep track of my requests.
+8 points
+high risk
+
+##----------------------------------------------------------##
