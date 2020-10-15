@@ -7,7 +7,6 @@ US 01.01.01
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN) so that I can lend more books and allow the borrowers to view the book information. 
 8 points 
 High risk 
-[[/images/US 01.01.01.png]]
 
 US 01.02.01 
 As an owner, I want the book description by scanning it off the book (at least the ISBN) so that I can easily find the description of a particular book. 
