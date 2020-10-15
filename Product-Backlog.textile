@@ -3,6 +3,8 @@ numbered (user story) so that (rationale)
 estimated size (in story points) 
 risk level 
 
+##----------------------------------------------------------##
+
 US 01.01.01 
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN) so that I can lend more books and allow the borrowers to view the book information. 
 8 points 
@@ -37,7 +39,9 @@ US 01.07.01
 As an owner, I want to delete a book in my books, in case I don't want to lend it anymore, or I don’t have it anymore.
 3 points
 Medium risk
- 
+
+##----------------------------------------------------------##
+
 US 02.01.01
 As an owner or borrower, I want a profile with a unique username and my contact information so that others can contact me when they have questions.
 3 point
@@ -53,7 +57,8 @@ As an owner or borrower, I want to retrieve and show the profile of a presented 
 1 point
 Medium risk
 
-Searching
+##----------------------------------------------------------##
+
 US 03.01.01
 As a borrower, I want to specify a keyword and search for all books that are not currently accepted or borrowed whose description contains the keyword so that I can find an available book that I want.
 8 points
@@ -64,7 +69,8 @@ As a borrower, I want search results to show each book with its description, own
 5 points
 high risk
 
-Requesting
+##----------------------------------------------------------##
+
 US 04.01.01
 As a borrower, I want to request a book that is not currently accepted or borrowed so that I can borrow a book.
 US 04.02.01
