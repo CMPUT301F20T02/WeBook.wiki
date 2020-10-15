@@ -63,3 +63,20 @@ US 03.02.01
 As a borrower, I want search results to show each book with its description, owner username, and status so that I can decide which book to borrow.
 5 points
 high risk
+
+Requesting
+US 04.01.01
+As a borrower, I want to request a book that is not currently accepted or borrowed so that I can borrow a book.
+US 04.02.01
+As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status so that I know which books I have requested and whether the request has been accepted.
+US 04.03.01
+As an owner, I want to be notified of a request so that I know a request needs to be processed.
+US 04.04.01
+As an owner, I want to view all the requests on one of my books so that I can decide which request to accept.
+Accepting
+US 05.01.01
+As an owner, I want to accept a request for one of my books (Any other requests on the book are declined.) so that I can lend my book to the one I choose.
+US 05.02.01
+As an owner, I want to decline a request for one of my books, in case I don’t want to lend a book to someone.
+US 05.03.01
+As a borrower, I want to be notified of an accepted request so that I know a request has been accepted, and proceed to pick up the book.
