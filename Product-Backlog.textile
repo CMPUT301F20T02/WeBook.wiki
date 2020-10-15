@@ -13,3 +13,8 @@ US 01.02.01
 As an owner, I want the book description by scanning it off the book (at least the ISBN) so that I can easily find the description of a particular book. 
 3 points 
 Medium risk 
+
+US 01.03.01 
+As an owner or borrower, I want a book to have a status to be one of available, requested, accepted, or borrowed so that I can know which book I can borrow or which book I have lent out. 
+1 point 
+Low risk 
