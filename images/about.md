@@ -1,4 +1,4 @@
-##
+(To editors) 
 
 images/ contains all images used by this wiki
 
