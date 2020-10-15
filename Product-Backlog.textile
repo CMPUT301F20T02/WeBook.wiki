@@ -17,3 +17,18 @@ US 01.03.01
 As an owner or borrower, I want a book to have a status to be one of available, requested, accepted, or borrowed so that I can know which book I can borrow or which book I have lent out. 
 1 point 
 Low risk 
+
+US 01.04.01
+As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers so that I can manage my book and keep track of them. 
+3 points 
+Medium risk
+
+US 01.05.01
+As an owner, I want to view a list of all my books, filtered by status so that it is easier to manage the books. 
+3 points 
+Medium risk
+
+US 01.06.01
+As an owner, I want to view and edit a book description in my books so that I can correct mistakes and update information. 
+3 points
+Medium risk 
