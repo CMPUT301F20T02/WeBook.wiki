@@ -164,10 +164,10 @@ Low risk
 
 US 09.01.01
 As an owner, I want to specify a geo-location on a map of where to receive a book when I accept a request on the book so that the borrower can easily find the right place to pick up the book. 
-6 points
+8 points
 High risk
 
 US 09.02.01
 As a borrower, I want to view the geo-location of where to receive a book I will be borrowing so that I can go to the right place to get the book. 
-6 points
+8 points
 High risk
