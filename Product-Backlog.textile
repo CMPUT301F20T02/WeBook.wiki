@@ -118,8 +118,8 @@ High risk
 
 US 06.01.01
 As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed so that it may be sure that the correct book is handed over. 
-points
-risk
+3 points
+Medium risk
 
 US 06.02.01
 As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it so that I can be sure to have borrowed the correct book, and be responsible for it. 
