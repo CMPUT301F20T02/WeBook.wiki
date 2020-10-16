@@ -1,2 +1,2 @@
 (To be completed)
-[[/images/prototyping/WeBookStoryboard.svg]]
+[[/images/prototyping/OwnerStory.svg]]
