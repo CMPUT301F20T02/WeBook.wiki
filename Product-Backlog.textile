@@ -123,51 +123,51 @@ Medium risk
 
 US 06.02.01
 As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it so that I can be sure to have borrowed the correct book, and be responsible for it. 
-points
-risk
+3 points
+Medium risk
 
 US 06.03.01
 As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username so that I know to whom the book should be returned. 
-points
-risk
+3 points
+Low risk
 
 ##----------------------------------------------------------## Returning
 
 US 07.01.01
 As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available so that it is sure that the correct book is returned and available for other borrowers. 
-points
-risk
+3 points
+Medium risk
 
 US 07.02.01
 As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available so that I can be sure that the correct book has been returned and available for other borrowers. 
-points
-risk 
+3 points
+Medium risk 
 
 ##----------------------------------------------------------## Photographs
 
 US 08.01.01
 As an owner, I want to optionally attach a photograph to a book of mine so that more information may be provided. 
-points
-risk
+2 points
+Low risk
 
 US 08.02.01
 As an owner, I want to delete any attached photograph for a book of mine so that I can correct a mistake or update a book. 
-points
-risk
+2 points
+Low risk
 
 US 08.03.01
 As an owner or borrower, I want to view any attached photograph for a book so that I can get more information about the book. 
-points
-risk 
+2 points
+Low risk 
 
 ##----------------------------------------------------------## Location
 
 US 09.01.01
 As an owner, I want to specify a geo-location on a map of where to receive a book when I accept a request on the book so that the borrower can easily find the right place to pick up the book. 
-points
-risk
+6 points
+High risk
 
 US 09.02.01
 As a borrower, I want to view the geo-location of where to receive a book I will be borrowing so that I can go to the right place to get the book. 
-points
-risk
+6 points
+High risk
