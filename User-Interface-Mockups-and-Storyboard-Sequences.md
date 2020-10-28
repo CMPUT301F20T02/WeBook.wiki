@@ -1,4 +1,4 @@
 **This is the Owner Story**
-[[/images/prototyping/OwnerStory.svg]]
+[[/images/prototyping/OwnerStory.png]]
 **This is the Borrower Story**
-[[/images/prototyping/BorrowerStory.svg]]
+[[/images/prototyping/BorrowerStory.png]]
