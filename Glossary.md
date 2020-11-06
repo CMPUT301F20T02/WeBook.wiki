@@ -6,11 +6,11 @@ Accept - Owners can accept one request for each of their books being requested a
 
 Accepted (Book-Status) - Once an owner accepts a request for a book, the book-status of that book switches from "requested" to "accepted". 
 
-Add Book - Owners can add books that they will lend to borrowers into the database. 
+Add Book - Owners can add books, that they will lend to borrowers, into the database. 
 
-All (for Borrower) - All of the books a borrower is requesting, being accepted or borrowing. 
+All (for a Borrower) - All of the books that a borrower is requesting, being accepted or borrowing 
 
-All (for Owner) - All of the books an owner added to the database. 
+All (for an Owner) - All of the books that an owner added to the database 
 
 Author - The author(s) of a book 
 
@@ -46,7 +46,7 @@ Email - The email address of a user
 
 ### I
 
-ISBN - The International Standard Book Number of a book 
+ISBN - The unique International Standard Book Number of a book 
 
 ### J
 
