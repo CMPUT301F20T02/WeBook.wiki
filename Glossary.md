@@ -8,9 +8,9 @@ Accepted (Book-Status) - Once an owner accepts a request for a book, the book-st
 
 Add Book - Owners can add books, that they will lend to borrowers, into the database. 
 
-All (for a Borrower) - All of the books that a borrower is requesting, being accepted or borrowing 
+All (of Books for a Borrower) - All of the books that the borrower actively requests (the request not being declined) 
 
-All (for an Owner) - All of the books that an owner added to the database 
+All (of Books for an Owner) - All of the books that the owner added to the database 
 
 Author - The author(s) of a book 
 
