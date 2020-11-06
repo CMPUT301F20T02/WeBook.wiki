@@ -2,6 +2,26 @@
 
 ### Coding
 
+Firebase Documentation
+
+By Google
+
+Knowledge (webpage content) is licensed under the Creative Commons Attribution 4.0 License;
+code samples are licensed under the Apache 2.0 License
+
+https://firebase.google.com/docs
+
+***
+
+Android Studio Documentation
+
+By Google
+
+Licensed under the Apache 2.0 License
+
+https://developer.android.com/docs
+
+
 ### Graphic
 
 [[/images/resource/iconfinder_book_285636.png]]
