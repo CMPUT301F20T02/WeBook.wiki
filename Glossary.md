@@ -2,35 +2,41 @@
 
 ### A
 
-Accept - 
+Accept - Owners can accept one request for each of their books being requested and automatically decline other requests associated with the same book at the time. 
 
-Accepted - 
+Accepted (Book-Status) - Once an owner accepts a request for a book, the book-status of that book switches from "requested" to "accepted". 
 
-Add Book - 
+Add Book - Owners can add books that they will lend to borrowers into the database. 
 
-All (Borrower) - 
+All (for Borrower) - All of the books a borrower is requesting, being accepted or borrowing. 
 
-All (Owner) - 
+All (for Owner) - All of the books an owner added to the database. 
 
-Author - 
+Author - The author(s) of a book 
 
-Available - 
+Available (Book-Status) - Once a book is added by its owner or returned by its borrower(s), till any further request associated with it, its book-status is "available". 
 
 ### B
 
-Book - 
+Book - A book and its digital representation added into the database by its owner. 
 
-Borrower - 
+Book-Status - The book-status, containing 4 kinds: "available", "requested", "accepted" and "borrowed", of a book within the database. 
+
+Borrowed (Book-Status) - Once a book is delivered and picked-up, its book-status switches from "accepted" to "borrowed". 
+
+Borrower (User-Type) - The user-type of users who can request and borrow books 
 
 ### C
 
 ### D
 
-Deliver - 
+Decline - Owners can decline any request for each of their books being requested. 
+
+Deliver - Once a request is accepted, its associated book will be delivered by the owner at a location and time set by the owner. 
 
 ### E
 
-Email - 
+Email - The email address of a user 
 
 ### F
 
@@ -40,6 +46,8 @@ Email -
 
 ### I
 
+ISBN - The International Standard Book Number of a book 
+
 ### J
 
 ### K
@@ -48,47 +56,53 @@ Email -
 
 ### M
 
-Me - 
+Me - The own profile page of a user 
 
 ### N
 
-Name (Book) - 
+Name (of Book) - The title of a book 
 
-Name (User, Owner, Borrower) - 
+Name (of User, Owner, Borrower) - The username of a user 
 
 ### O
 
-Owner - 
+Owner (User-Type) - The user-type of users who can add books and accept/decline requests associated with their books 
 
 ### P
 
-Phone - 
+Phone - The phone number of a user 
 
-Pick-Up - 
+Pick-Up - Once a request is accepted, the associated borrower can pick-up the associated book delivered by the owner at a location and time set by the owner. 
+
+Profile (of Books) - The profile page of a book 
+
+Profile (of Users) - The profile page of a user other than me 
 
 ### Q
 
 ### R
 
-Request - 
+Request - Borrowers can request a book if the book's book-status is neither "accepted" nor "borrowed". 
 
-Requested - 
+Requested (Book-Status) - Once a borrower requests a book whose book-status is "available", the book-status of that book switches from "available" to "requested". 
 
-Requests / Request List - 
+Requests / Request List - A list of requests associated with a user or a book 
 
-Return - 
+Return - Once a book is borrowed, its associated borrower will return the book to the owner at a location and time set by the borrower. 
 
 ### S
 
 ### T
 
+Title - The title of a book 
+
 ### U
 
-User - 
+User - Signed-Up WeBook user 
 
-Username - 
+Username - The unique username of a user 
 
-User Type - 
+User-Type - The type, which can be either "owner" or "borrower", of a user 
 
 ### V
 
