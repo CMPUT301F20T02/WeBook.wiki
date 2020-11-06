@@ -9,7 +9,7 @@ US 03.02.01 (Sprint 1)
 
 ***
 
-Group (Jiayuan, Siyuan) - Branch (jiayuan5, siyuan9)
+Group (Jiayuan, Siyuan) - Branch jiayuan5siyuan9
 
 US 04.01.01 (Sprint 1)
 
