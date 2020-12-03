@@ -61,14 +61,14 @@ US 00 Log-Out (Sprint 1)
 
 Group (Senyu, Jiayuan)
 
-US 06.01.01
+US 06.01.01 (Sprint 2)
 
-US 06.02.01
+US 06.02.01 (Sprint 2)
 
-US 07.01.01
+US 07.01.01 (Sprint 2)
 
-US 07.02.01
+US 07.02.01 (Sprint 2)
 
-US 09.01.01
+US 09.01.01 (Sprint 2)
 
-US 09.02.01
+US 09.02.01 (Sprint 2)
